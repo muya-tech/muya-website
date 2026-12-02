@@ -1,20 +1,24 @@
-## First time install
+# Muya Technology website
 
-```
-yarn
+This repository is the source for the Muya Technology PLC website at [muyatechnology.com](https://muyatechnology.com/). The Vercel project serves the committed static site in `dist/`; its existing domain and project settings remain managed in Vercel.
+
+## Run locally
+
+```sh
+python3 -m http.server 4173 --directory dist
 ```
 
-## Local Development
-```
-yarn start
-```
+Open http://localhost:4173. The site has no runtime dependencies.
 
-## Publish to Live Site
+## Edit and build
 
-First commit and push your changes to main
+- Edit page content in `build.py`, then run `python3 build.py` to regenerate the HTML pages and original SVG artwork.
+- Edit styling and interaction in `dist/style.css` and `dist/app.js`.
+- Built HTML and assets are committed. Vercel validates the JavaScript and serves `dist` according to `vercel.json`.
+- Navigation, service tabs, values carousel, spatial gallery, native dialogs, and a local project-brief download are implemented.
+- Motion can be paused and respects the operating-system reduced-motion setting.
+- The contact-page link opens Muya’s existing inquiry form. The project-brief download creates a file locally and does not submit an inquiry.
 
-Then in your local terminal
+## Content and imagery
 
-```
-yarn deploy
-```
+Published company facts are based on Muya Technology’s website. The contextual photographs depict Addis Ababa; the five team portraits are the images previously published on Muya’s About page. See `ASSETS.md` and the in-site credits for sources and asset details.

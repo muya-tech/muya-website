@@ -1,4 +1,6 @@
+.DS_Store
+.vercel/
+.env*
 node_modules/
-.cache/
-public
-src/gatsby-types.d.ts
+cook/stills/
+cook/compare/

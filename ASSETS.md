@@ -1,0 +1,18 @@
+# Asset provenance
+All photographs are downloaded and self-hosted, used under the Unsplash License (https://unsplash.com/license).
+- assets/addis-skyline.jpg: Daniel Emale, Addis Ababa, Ethiopia. https://unsplash.com/photos/a-group-of-tall-buildings-under-a-cloudy-sky-rt_dh7UJ3NQ
+- assets/bole-street.jpg: Bemnet Mesfin, Bole Medhanialem, Addis Ababa, Ethiopia. https://unsplash.com/photos/busy-city-street-with-modern-buildings-and-traffic-u5UktTgW-Yw
+- assets/addis-creative.jpg: Abenezer Shewaga, creative work in Mexico Square, Addis Ababa, Ethiopia. https://unsplash.com/photos/Oo7Xk0tbrZQ
+These are contextual photographs of Ethiopia, not staff, Muya offices or client projects.
+Display font: Barlow Condensed, Jeremy Tribby. SIL Open Font License, Google Fonts.
+All SVG artwork: generated in build.py for this redesign.
+Design/motion reference: https://www.chandebootcamp.com/ . No original reference assets or code reused.
+Company facts: https://muyatechnology.com/ and its about, services, our-work and contact pages.
+
+## Original Muya team portraits
+Verified against the named portraits on https://muyatechnology.com/about/ after client-side loading on 2026-11-30. Self-hosted in assets/team/ for the requested redesign.
+- Samuel Balcha: https://muyatechnology.com/images/staff/sammy-profile.png
+- Anteneh Addis: https://muyatechnology.com/images/staff/anteneh-3.png
+- Groum Tefera: https://muyatechnology.com/images/staff/groum-profile.png
+- Daniel Leul: https://muyatechnology.com/images/staff/danny-profile.png
+- Mehrteab Leul: https://muyatechnology.com/images/staff/Mehrteab-Leul-profile.png
