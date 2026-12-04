@@ -1,4 +1,5 @@
 from pathlib import Path
+from html import escape
 import math, random
 ROOT=Path(__file__).parent
 D=ROOT/'dist'
@@ -103,6 +104,21 @@ for initials,name,role in [('SB','Samuel Balcha','General Manager'),('AA','Anten
     profile = team_linkedin.get(name)
     linkedin = f'<a class="team-linkedin" href="{profile}" target="_blank" rel="noopener noreferrer" aria-label="{name} on LinkedIn"><span class="linkedin-monogram" aria-hidden="true">in</span>LINKEDIN PROFILE</a>' if profile else ''
     about+=f'<article class="team-person reveal">{portrait}<div><h3>{name}</h3><p>{role}</p>{linkedin}</div></article>'
+about+='''</div></section><section class="team-section paper developer-team"><div class="section-meta"><span>[ OUR DEVELOPMENT TEAM ]</span><span>SOFTWARE ENGINEERING</span></div><h2>SKILLS IN SERVICE.<br>BUILDING TOGETHER.</h2><div class="team-grid">'''
+developers = [
+    ('Fikir Samuel', 'Senior Frontend Developer', 'fikir-samuel.png', 'https://www.linkedin.com/in/fikir-samuel-42596a296', 'Fikir works across software and data engineering, with a focus on frontend development. He builds responsive web experiences using JavaScript, TypeScript, Next.js and REST APIs.'),
+    ('Natnael Tewodros', 'Full-Stack Developer', 'natnael-tewodros.jpg', 'https://www.linkedin.com/in/natnael-tewodros-9b9b651b5', 'Natnael is a full-stack developer with experience building responsive web and mobile applications. His work spans frontend and backend development, using tools including React, Next.js, Node.js and JavaScript.'),
+    ('Mohamoud Osman Ibrahim', 'Senior .NET Engineer & Architect', 'mohamoud-osman-ibrahim.jpg', 'https://www.linkedin.com/in/mohamoud-osman-ibrahim-125b003', 'Mohamoud is a software architect focused on cloud-native and distributed systems. He works with .NET, ASP.NET Core, Azure, PostgreSQL, CQRS and event-sourced architectures.'),
+]
+for name, role, photo, profile, bio in developers:
+    safe_name = escape(name)
+    safe_role = escape(role)
+    safe_photo = escape(photo, quote=True)
+    safe_profile = escape(profile, quote=True)
+    safe_bio = escape(bio)
+    portrait = f'<img class="team-portrait" src="/assets/team/{safe_photo}" alt="Portrait of {safe_name}" width="130" height="130" loading="lazy">'
+    linkedin = f'<a class="team-linkedin" href="{safe_profile}" target="_blank" rel="noopener noreferrer" aria-label="{safe_name} on LinkedIn"><span class="linkedin-monogram" aria-hidden="true">in</span>LINKEDIN PROFILE</a>'
+    about += f'<article class="team-person developer-person reveal">{portrait}<div><h3>{safe_name}</h3><p class="developer-role">{safe_role}</p><p class="developer-bio">{safe_bio}</p>{linkedin}</div></article>'
 about+='''</div></section><section class="about-values dark"><h2>HOW WE<br>SHOW UP.</h2><div><article class="reveal"><h3>CLARITY & TRANSPARENCY</h3><p>Reduce ambiguity. Communicate honestly. Make complex topics easier to work with.</p></article><article class="reveal"><h3>COME PREPARED</h3><p>Research and document first. Respect our clients’ time by asking better questions.</p></article><article class="reveal"><h3>WORK TOGETHER</h3><p>Understand each client’s needs and goals through close collaboration.</p></article><article class="reveal"><h3>KEEP GROWING</h3><p>Build the skills that serve the needs of today and the possibilities of tomorrow.</p></article></div></section>'''
 
 work='''<section class="page-intro paper"><div class="section-meta"><span>[ OUR EXPERTISE ]</span><span>CAPABILITIES. WITH A PURPOSE.</span></div><h1>EXPLORE THE<br><em>POSSIBILITIES.</em></h1><div class="page-intro-bottom"><p>Four focus areas connect our skills to meaningful outcomes. Explore where we put our energy.</p><a class="pill" href="/contact/">LET’S BUILD TOGETHER</a></div></section><section class="spatial-section dark"><div class="gallery-toolbar"><span>[ THE FIELD OF POSSIBILITIES ]</span><div><button id="gallery-layout" aria-pressed="false">SWITCH TO GRID</button><button id="gallery-reset">RESET VIEW</button></div></div><div class="spatial-gallery" tabindex="0" role="region" aria-label="Interactive focus-area gallery. Drag to move, or use arrow keys. Select a card for details."><div class="spatial-track">'''

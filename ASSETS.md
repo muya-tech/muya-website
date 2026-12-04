@@ -1,5 +1,5 @@
 # Asset provenance
-All photographs are downloaded and self-hosted, used under the Unsplash License (https://unsplash.com/license).
+Contextual photographs are downloaded and self-hosted under the Unsplash License (https://unsplash.com/license). Team portraits are separately sourced as noted below.
 - assets/addis-skyline.jpg: Daniel Emale, Addis Ababa, Ethiopia. https://unsplash.com/photos/a-group-of-tall-buildings-under-a-cloudy-sky-rt_dh7UJ3NQ
 - assets/bole-street.jpg: Bemnet Mesfin, Bole Medhanialem, Addis Ababa, Ethiopia. https://unsplash.com/photos/busy-city-street-with-modern-buildings-and-traffic-u5UktTgW-Yw
 - assets/addis-creative.jpg: Abenezer Shewaga, creative work in Mexico Square, Addis Ababa, Ethiopia. https://unsplash.com/photos/Oo7Xk0tbrZQ
@@ -16,3 +16,9 @@ Verified against the named portraits on https://muyatechnology.com/about/ after 
 - Groum Tefera: https://muyatechnology.com/images/staff/groum-profile.png
 - Daniel Leul: https://muyatechnology.com/images/staff/danny-profile.png
 - Mehrteab Leul: https://muyatechnology.com/images/staff/Mehrteab-Leul-profile.png
+
+## Developer portraits
+The three developer portraits below were downloaded from their public LinkedIn profile photos and are self-hosted in `dist/assets/team/`. Each profile is linked from its card on the About page.
+- Fikir Samuel: `fikir-samuel.png` — https://www.linkedin.com/in/fikir-samuel-42596a296
+- Natnael Tewodros: `natnael-tewodros.jpg` — https://www.linkedin.com/in/natnael-tewodros-9b9b651b5
+- Mohamoud Osman Ibrahim: `mohamoud-osman-ibrahim.jpg` — https://www.linkedin.com/in/mohamoud-osman-ibrahim-125b003
