@@ -18,7 +18,8 @@ Verified against the named portraits on https://muyatechnology.com/about/ after 
 - Mehrteab Leul: https://muyatechnology.com/images/staff/Mehrteab-Leul-profile.png
 
 ## Developer portraits
-The three developer portraits below were downloaded from their public LinkedIn profile photos and are self-hosted in `dist/assets/team/`. Each profile is linked from its card on the About page.
+The developer portraits below were downloaded from their public LinkedIn profile photos and are self-hosted in `dist/assets/team/`. Each profile is linked from its card on the About page.
 - Fikir Samuel: `fikir-samuel.png` — https://www.linkedin.com/in/fikir-samuel-42596a296
 - Natnael Tewodros: `natnael-tewodros.jpg` — https://www.linkedin.com/in/natnael-tewodros-9b9b651b5
 - Mohamoud Osman Ibrahim: `mohamoud-osman-ibrahim.jpg` — https://www.linkedin.com/in/mohamoud-osman-ibrahim-125b003
+- Yonas Mulugeta: `yonas-mulugeta.jpg` — https://www.linkedin.com/in/yonasmulugeta

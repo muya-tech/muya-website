@@ -104,11 +104,12 @@ for initials,name,role in [('SB','Samuel Balcha','General Manager'),('AA','Anten
     profile = team_linkedin.get(name)
     linkedin = f'<a class="team-linkedin" href="{profile}" target="_blank" rel="noopener noreferrer" aria-label="{name} on LinkedIn"><span class="linkedin-monogram" aria-hidden="true">in</span>LINKEDIN PROFILE</a>' if profile else ''
     about+=f'<article class="team-person reveal">{portrait}<div><h3>{name}</h3><p>{role}</p>{linkedin}</div></article>'
-about+='''</div></section><section class="team-section paper developer-team"><div class="section-meta"><span>[ OUR DEVELOPMENT TEAM ]</span><span>SOFTWARE ENGINEERING</span></div><h2>SKILLS IN SERVICE.<br>BUILDING TOGETHER.</h2><div class="team-grid">'''
+about+='''</div></section><section class="team-section paper developer-team"><div class="section-meta"><span>[ OUR DEVELOPMENT TEAM ]</span><span>SOFTWARE &amp; PRODUCT DESIGN</span></div><h2>SKILLS IN SERVICE.<br>BUILDING TOGETHER.</h2><div class="team-grid">'''
 developers = [
     ('Fikir Samuel', 'Senior Frontend Developer', 'fikir-samuel.png', 'https://www.linkedin.com/in/fikir-samuel-42596a296', 'Fikir works across software and data engineering, with a focus on frontend development. He builds responsive web experiences using JavaScript, TypeScript, Next.js and REST APIs.'),
     ('Natnael Tewodros', 'Full-Stack Developer', 'natnael-tewodros.jpg', 'https://www.linkedin.com/in/natnael-tewodros-9b9b651b5', 'Natnael is a full-stack developer with experience building responsive web and mobile applications. His work spans frontend and backend development, using tools including React, Next.js, Node.js and JavaScript.'),
     ('Mohamoud Osman Ibrahim', 'Senior .NET Engineer & Architect', 'mohamoud-osman-ibrahim.jpg', 'https://www.linkedin.com/in/mohamoud-osman-ibrahim-125b003', 'Mohamoud is a software architect focused on cloud-native and distributed systems. He works with .NET, ASP.NET Core, Azure, PostgreSQL, CQRS and event-sourced architectures.'),
+    ('Yonas Mulugeta', 'UI Designer & Software Developer', 'yonas-mulugeta.jpg', 'https://www.linkedin.com/in/yonasmulugeta', 'Yonas is a UI designer and software professional whose experience spans digital product design, software development and technology leadership. He works with JavaScript frameworks such as React and Vue, as well as Node.js and PHP.'),
 ]
 for name, role, photo, profile, bio in developers:
     safe_name = escape(name)
