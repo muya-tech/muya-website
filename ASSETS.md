@@ -23,3 +23,4 @@ The developer portraits below were downloaded from their public LinkedIn profile
 - Natnael Tewodros: `natnael-tewodros.jpg` — https://www.linkedin.com/in/natnael-tewodros-9b9b651b5
 - Mohamoud Osman Ibrahim: `mohamoud-osman-ibrahim.jpg` — https://www.linkedin.com/in/mohamoud-osman-ibrahim-125b003
 - Yonas Mulugeta: `yonas-mulugeta.jpg` — https://www.linkedin.com/in/yonasmulugeta
+- Tokuma Sime: `tokuma-sime.png` — https://www.linkedin.com/in/tokuma-sime

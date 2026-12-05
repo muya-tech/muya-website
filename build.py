@@ -110,6 +110,7 @@ developers = [
     ('Natnael Tewodros', 'Full-Stack Developer', 'natnael-tewodros.jpg', 'https://www.linkedin.com/in/natnael-tewodros-9b9b651b5', 'Natnael is a full-stack developer with experience building responsive web and mobile applications. His work spans frontend and backend development, using tools including React, Next.js, Node.js and JavaScript.'),
     ('Mohamoud Osman Ibrahim', 'Senior .NET Engineer & Architect', 'mohamoud-osman-ibrahim.jpg', 'https://www.linkedin.com/in/mohamoud-osman-ibrahim-125b003', 'Mohamoud is a software architect focused on cloud-native and distributed systems. He works with .NET, ASP.NET Core, Azure, PostgreSQL, CQRS and event-sourced architectures.'),
     ('Yonas Mulugeta', 'UI Designer & Software Developer', 'yonas-mulugeta.jpg', 'https://www.linkedin.com/in/yonasmulugeta', 'Yonas is a UI designer and software professional whose experience spans digital product design, software development and technology leadership. He works with JavaScript frameworks such as React and Vue, as well as Node.js and PHP.'),
+    ('Tokuma Sime', 'Product Designer (UI/UX)', 'tokuma-sime.png', 'https://www.linkedin.com/in/tokuma-sime', 'Tokuma is a product designer with experience shaping web and mobile products across e-learning, SaaS, e-commerce and real estate. His work includes user research, prototyping and design systems, with a focus on making digital experiences clear and intuitive.'),
 ]
 for name, role, photo, profile, bio in developers:
     safe_name = escape(name)
