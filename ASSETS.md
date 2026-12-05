@@ -9,6 +9,13 @@ All SVG artwork: generated in build.py for this redesign.
 Design/motion reference: https://www.chandebootcamp.com/ . No original reference assets or code reused.
 Company facts: https://muyatechnology.com/ and its about, services, our-work and contact pages.
 
+## Product screenshots
+Four optimized WebP captures for the Products page, captured on 2026-12-05 from the supplied product pages. They are self-hosted in `dist/assets/products/`; they are real product captures, not stock or AI-generated images.
+- `inbirr.webp`: desktop preview on https://inbirr.tech/ (the source page labels it a preview/test build).
+- `temari.webp`: sample quiz on https://debter.app/ (the live site currently brands itself as Temari).
+- `brandamba.webp`: interactive product preview on https://3001-iuehe4iwdgvginr5ne4q6-ba72aa81.us5.manus.computer/; visible dashboard figures are illustrative demo data. The related sign-in link is https://promo-mekele.up.railway.app/.
+- `swen552.webp`: course banner and week sequence on https://swen552cp-ixttiwrw.manus.space/.
+
 ## Original Muya team portraits
 Verified against the named portraits on https://muyatechnology.com/about/ after client-side loading on 2026-11-30. Self-hosted in assets/team/ for the requested redesign.
 - Samuel Balcha: https://muyatechnology.com/images/staff/sammy-profile.png

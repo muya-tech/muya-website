@@ -19,8 +19,9 @@ Open http://localhost:4173. The site has no runtime dependencies.
 - Motion can be paused and respects the operating-system reduced-motion setting.
 - The contact-page link opens Muya’s existing inquiry form. The project-brief download creates a file locally and does not submit an inquiry.
 
-## Publish
+- The Products page copy and card content are maintained in `products-page.html`; its optimized captures are in `dist/assets/products/`.
 
+## Publish
 GitHub Pages publishes the contents of the `gh-pages` branch root. After building, copy the contents of `dist/` to that branch root, retain its existing `CNAME` file, then commit and push the updated branch. The `vercel.json` configuration is retained for an optional Vercel preview; it does not control the production domain.
 
 ## Content and imagery
